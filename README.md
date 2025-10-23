@@ -1,6 +1,4 @@
 
-
-## Description
 # 🚀 NestJS Learning Journey
 
 ## 🧠 Overview
